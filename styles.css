@@ -51,7 +51,7 @@ button {
 }
 
 :root {
-  --pad: clamp(88px, 8vw, 118px);
+  --pad: clamp(74px, 6vw, 100px);
   --serif: "Newsreader", Georgia, serif;
   scroll-padding-block: 28px;
 }
@@ -59,7 +59,7 @@ button {
 header,
 main,
 footer {
-  width: min(calc(100% - 2 * var(--pad)), 1060px);
+  width: min(calc(100% - 2 * var(--pad)), 1120px);
   margin: auto;
 }
 header,
@@ -70,7 +70,7 @@ footer,
   justify-content: space-between;
 }
 header {
-  height: 100px;
+  height: 72px;
 }
 .theme-toggle {
   display: grid;
@@ -113,14 +113,14 @@ time {
   display: none;
 }
 
-/* Inline shortcuts move to the lower left once the introduction passes. */
+/* The slot holds the row’s place while the same links dock at the left. */
 .hero-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   column-gap: 28px;
-  row-gap: 10px;
-  margin-top: 20px;
+  row-gap: 6px;
+  margin-top: 14px;
 }
 .hero-links > button,
 .hero-links > a {
@@ -140,11 +140,14 @@ time {
   border-right: 1px solid var(--line);
 }
 nav {
+  position: relative;
+  z-index: 3;
   display: flex;
   align-items: center;
   gap: 10px;
 }
 .icon {
+  background: radial-gradient(circle, var(--paper) 55%, transparent 58%);
   position: relative;
   display: grid;
   place-items: center;
@@ -175,34 +178,30 @@ nav {
 .icon:focus-visible span {
   opacity: 1;
 }
-nav.corner {
-  position: fixed;
-  z-index: 3;
-  left: 12px;
-  bottom: 0;
-  flex-direction: column;
-  gap: 0;
+.shortcut-slot:has(.rail) {
+  border-color: transparent;
 }
-.corner .icon {
+nav.rail {
+  position: fixed;
+  left: max(10px, (100vw - 1264px) / 2);
+  top: 50%;
+  transform: translateY(-50%);
+  flex-direction: column;
+  gap: 2px;
+}
+.rail .icon {
   width: 48px;
   height: 48px;
 }
-.corner .icon svg {
+.rail .icon svg {
   width: 29px;
   height: 29px;
 }
-.corner .icon:nth-child(-n + 2) svg {
+.rail .icon:nth-child(-n + 2) svg {
   width: 34px;
   height: 34px;
 }
-.corner:after {
-  content: "";
-  width: 2px;
-  height: clamp(44px, 11svh, 92px);
-  background: currentColor;
-  opacity: 0.32;
-}
-.corner .icon span {
+.rail .icon span {
   top: auto;
   left: 100%;
   padding: 4px 7px;
@@ -214,20 +213,8 @@ nav.corner {
     opacity: 1;
   }
 }
-@media (prefers-reduced-motion: no-preference) {
-  nav.corner {
-    animation: lift 280ms var(--ease) both;
-  }
-  @keyframes lift {
-    from {
-      transform: translateY(100%);
-      opacity: 0;
-    }
-  }
-}
-
 .hero {
-  padding: clamp(38px, 6vh, 90px) 0 clamp(46px, 6vh, 88px);
+  padding: clamp(12px, 2.4vh, 28px) 0 clamp(26px, 3.5vh, 40px);
 }
 h1,
 h2,
@@ -257,7 +244,7 @@ h1 svg {
   font-size: clamp(18px, 1.45vw, 20px);
   line-height: 1.55;
   letter-spacing: -0.024em;
-  margin: 20px 0 0;
+  margin: 14px 0 0;
   text-wrap: pretty;
   color: var(--muted);
 }
@@ -268,7 +255,7 @@ h1 svg {
 #work,
 #github,
 #contact {
-  margin-top: clamp(78px, 10vw, 136px);
+  margin-top: clamp(38px, 4.5vw, 62px);
 }
 #contact {
   display: flex;
@@ -284,7 +271,7 @@ h2 {
   font-weight: 700;
 }
 .heading {
-  padding-bottom: 18px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--ink);
   gap: 12px;
   align-items: baseline;
@@ -292,13 +279,24 @@ h2 {
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(22px, 3.5vw, 60px);
-  margin-top: 36px;
+  gap: clamp(22px, 3vw, 44px);
+  margin-top: 20px;
 }
 .project {
   position: relative;
   display: flex;
   flex-direction: column;
+}
+@media (min-width: 961px) {
+  .project > div:last-child {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .project small {
+    margin-top: auto;
+  }
 }
 .project a:after {
   content: "";
@@ -314,8 +312,8 @@ h2 {
 }
 .art {
   background: radial-gradient(circle, var(--line) 1px, transparent 1.15px) center/13px 13px;
-  padding: 5% 0;
-  margin-bottom: 25px;
+  padding: 2% 0;
+  margin-bottom: 16px;
 }
 .art svg {
   overflow: visible;
@@ -339,7 +337,7 @@ h3 {
 .project p:not(.meta) {
   font-size: 16px;
   line-height: 1.55;
-  margin: 10px 0 15px;
+  margin: 7px 0 9px;
   color: var(--muted);
 }
 .meta,
@@ -348,7 +346,7 @@ h3 {
   color: var(--accent);
 }
 .meta {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
 }
 details,
 .repo {
@@ -361,7 +359,7 @@ summary,
   gap: 14px;
   align-items: center;
   font-weight: 700;
-  padding: 21px 0;
+  padding: 15px 0;
   cursor: pointer;
 }
 summary::-webkit-details-marker {
@@ -381,12 +379,12 @@ summary small:after {
   content: " −";
 }
 details p {
-  margin: 0 0 24px;
+  margin: 0 0 16px;
   max-width: 66ch;
 }
 #status {
   display: block;
-  padding-top: 20px;
+  padding-top: 14px;
 }
 .email {
   display: inline-block;
@@ -398,8 +396,8 @@ details p {
 }
 footer {
   border-top: 1px solid var(--line);
-  margin-top: 36px;
-  padding: 25px 0 50px;
+  margin-top: 24px;
+  padding: 18px 0 28px;
 }
 dialog {
   color: var(--ink);
@@ -432,7 +430,7 @@ dialog form[method="dialog"] button {
   .icon:hover span {
     color: var(--accent);
   }
-  nav:not(.corner) .icon:hover {
+  nav:not(.rail) .icon:hover {
     box-shadow: inset 0 0 0 1.5px currentColor;
   }
 }
@@ -443,17 +441,6 @@ dialog form[method="dialog"] button {
   .wave {
     transform-origin: 338px 154px;
     transition: transform 0.2s ease;
-  }
-  nav:not(.corner) .icon {
-    animation: rise 0.26s var(--ease) backwards;
-    animation-delay: calc(50ms * var(--i));
-  }
-
-  @keyframes rise {
-    from {
-      opacity: 0;
-      transform: translateX(-9px);
-    }
   }
   @media (hover: hover) and (pointer: fine) {
     .mascot:hover .wave {
@@ -509,7 +496,7 @@ dialog form[method="dialog"] button {
     grid-template-columns: 40% 1fr;
     gap: 5%;
     align-items: center;
-    padding: 36px 0;
+    padding: 24px 0;
     border-bottom: 1px solid var(--line);
   }
   .art {
@@ -542,27 +529,23 @@ dialog form[method="dialog"] button {
   footer {
     padding-left: 36px;
   }
-  nav.corner {
+  nav.rail {
     left: 0;
   }
-  .corner .icon {
+  .rail .icon {
     width: 44px;
     height: 46px;
   }
-  .corner .icon svg {
+  .rail .icon svg {
     width: 23px;
     height: 23px;
   }
-  .corner .icon:nth-child(-n + 2) svg {
+  .rail .icon:nth-child(-n + 2) svg {
     width: 28px;
     height: 28px;
   }
-  .corner:after {
-    width: 1px;
-    height: calc(48px + env(safe-area-inset-bottom));
-  }
   .hero-links {
-    gap: 12px 20px;
+    gap: 4px 20px;
   }
   .shortcut-slot {
     width: 100%;
@@ -570,15 +553,15 @@ dialog form[method="dialog"] button {
     border-right: 0;
     margin-left: -7px;
   }
-  nav:not(.corner) .icon {
+  nav:not(.rail) .icon {
     width: 48px;
     height: 48px;
   }
-  nav:not(.corner) .icon svg {
+  nav:not(.rail) .icon svg {
     width: 30px;
     height: 30px;
   }
-  nav:not(.corner) .icon:nth-child(-n + 2) svg {
+  nav:not(.rail) .icon:nth-child(-n + 2) svg {
     width: 36px;
     height: 36px;
   }
@@ -587,13 +570,13 @@ dialog form[method="dialog"] button {
     font-size: 12px;
   }
   header {
-    height: 70px;
+    height: 56px;
   }
   .location {
     display: none;
   }
   .hero {
-    padding: 44px 0 60px;
+    padding: 14px 0 26px;
   }
   h1 {
     font-size: clamp(44px, 13vw, 78px);
@@ -603,7 +586,7 @@ dialog form[method="dialog"] button {
   .bio {
     font-size: 17px;
     line-height: 1.55;
-    margin-top: 22px;
+    margin-top: 14px;
   }
   .heading {
     padding-bottom: 14px;
@@ -620,15 +603,15 @@ dialog form[method="dialog"] button {
   }
   .project {
     display: block;
-    padding: 30px 0 38px;
+    padding: 20px 0 22px;
   }
   .art {
-    margin: 0 auto 22px;
+    margin: 0 auto 12px;
     width: min(100%, 350px);
   }
   #contact {
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 14px;
   }
   #contact div {
     min-width: 0;
@@ -642,14 +625,11 @@ dialog form[method="dialog"] button {
   }
 }
 @media (max-height: 325px) {
-  .corner:after {
-    height: 20px;
-  }
-  nav.corner {
+  nav.rail {
     max-height: 100svh;
     overflow-y: auto;
   }
-  .corner .icon {
+  .rail .icon {
     flex-shrink: 0;
   }
 }
@@ -676,7 +656,7 @@ dialog form[method="dialog"] button {
 #profile img {
   border-radius: 50%;
 }
-.corner #profile:not([hidden]) {
+.rail #profile:not([hidden]) {
   left: 100%;
   top: auto;
 }
@@ -973,17 +953,17 @@ html:has(dialog[open]) {
 /* Education and achievements */
 .cv {
   max-width: 830px;
-  padding: 4vh 0;
+  padding: 2vh 0;
 }
 .cv h1 {
   font-size: clamp(44px, 8vw, 82px);
   max-width: none;
 }
 .cv section {
-  margin-top: 62px;
+  margin-top: 38px;
 }
 .cv h3 {
-  margin: 30px 0 6px;
+  margin: 22px 0 5px;
   font-size: 26px;
 }
 .cv p,

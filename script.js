@@ -38,19 +38,58 @@ if ($("#projects")) {
     slot = $(".shortcut-slot"),
     projects = $("#projects");
   const projectLink = shortcuts.querySelector('a[href="#projects"]');
-  function placeShortcuts() {
+  const icons = [...shortcuts.querySelectorAll(".icon")];
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+  // Measure before and after switching layouts, including any interrupted motion.
+  function moveShortcuts(dock, animate) {
+    if (shortcuts.classList.contains("rail") === dock) return;
+    const before = icons.map((icon) => icon.getBoundingClientRect());
+    for (const icon of icons) {
+      for (const animation of icon.getAnimations()) animation.cancel();
+    }
+    shortcuts.classList.toggle("rail", dock);
+    if (!animate || reduceMotion.matches) return;
+
+    const after = icons.map((icon) => icon.getBoundingClientRect());
+    icons.forEach((icon, i) => {
+      const start = before[i],
+        end = after[i];
+      const x = start.left - end.left + (start.width - end.width) / 2;
+      const y = start.top - end.top + (start.height - end.height) / 2;
+      const scale = start.width / end.width;
+      // Sweep left first, fanning the icons apart as the row turns vertical.
+      // Sample the same curve in reverse when moving back to the introduction.
+      const frames = Array.from({ length: 13 }, (_, step) => {
+        const t = step / 12;
+        const progress = dock ? t : 1 - t;
+        const horizontal = (1 - progress) ** 2;
+        const vertical = progress ** 2;
+        const spread = (i - 1) * 104 * progress * (1 - progress);
+        const dx = x * (dock ? horizontal : 1 - horizontal);
+        const dy = y * (dock ? 1 - vertical : vertical) + spread;
+        const size = scale + (1 - scale) * t;
+        return { transform: `translate(${dx}px, ${dy}px) scale(${size})` };
+      });
+      icon.animate(frames, { duration: 440, easing: "cubic-bezier(.25,.6,.28,1)" });
+    });
+  }
+
+  function placeShortcuts(animate = false) {
     const rect = projects.getBoundingClientRect();
-    const showCorner = slot.getBoundingClientRect().bottom <= 0;
-    shortcuts.classList.toggle("corner", showCorner);
+    const slotTop = slot.getBoundingClientRect().top;
+    // A small dead band keeps tiny scroll reversals from toggling the layout.
+    const threshold = shortcuts.classList.contains("rail") ? 54 : 30;
+    moveShortcuts(slotTop <= threshold, animate);
     const active = rect.top < innerHeight * 0.33 && rect.bottom > innerHeight * 0.33;
     if (active !== projectLink.hasAttribute("aria-current")) {
       if (active) projectLink.setAttribute("aria-current", "location");
       else projectLink.removeAttribute("aria-current");
     }
   }
-  addEventListener("scroll", placeShortcuts, { passive: true });
-  addEventListener("resize", placeShortcuts);
-  new ResizeObserver(placeShortcuts).observe(document.body);
+  addEventListener("scroll", () => placeShortcuts(true), { passive: true });
+  addEventListener("resize", () => placeShortcuts());
+  new ResizeObserver(() => placeShortcuts()).observe(document.body);
   placeShortcuts();
   $("#resume").onclick = () => $("#resume-modal").showModal();
 }
