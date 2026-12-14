@@ -1,601 +1,431 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krishna Jha — Full-stack Developer & Electronics Engineer</title>
-  <meta name="description"
-    content="Portfolio of Krishna Jha — Electronics & Communication Engineering student at NIT Calicut and full-stack developer." />
-  <meta name="color-scheme" content="light" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=5.0" />
-</head>
-
-<body>
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
-  </div>
-
-  <header class="site-header">
-    <a class="brand" href="#top">
-      <span class="brand__mark" aria-hidden="true">KK</span>
-      <span class="brand__text">
-        <strong>KKJ</strong>
-        <small>ECE · Full-stack · NIT Calicut</small>
-      </span>
-    </a>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
-      aria-controls="main-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <nav class="nav" id="main-nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#work">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="achievements.html">Achievements</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="section hero reveal" style="position: relative; z-index: 50;">
-      <p class="eyebrow">Electronics &amp; Communication Engineering · NIT Calicut</p>
-      <h1>Krishna Kumar Jha</h1>
-      <p class="hero__lede">
-        I build full-stack software and engineer electronics — from React and TypeScript
-        on the front end to Node.js services and circuits underneath. I care about software
-        that is dependable, fast, and straightforward to use.
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Krishna Kumar Jha · Selected work</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='1' y='1' width='18' height='18' rx='4' fill='teal'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,60,500;1,60,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <meta
+      name="description"
+      content="Krishna Kumar Jha’s portfolio. Electronics and Communication Engineering at NIT Calicut, developer tools, native apps and intelligent hardware."
+    />
+    <link rel="stylesheet" href="./styles.css?v=6" />
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <a class="availability" href="mailto:krishnakumar789612@gmail.com">Open to internships</a>
+      <span class="location">Calicut, India <time id="clock"></time></span
+      ><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg
+          viewBox="0 0 24 24"
+          width="23"
+          height="23"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+          <g class="sun">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+          </g>
+        </svg>
+      </button>
+    </header>
+    <main>
+      <section class="hero" id="about">
+        <h1>
+          Krishna Kumar
+          <em
+            >Jha<svg aria-hidden="true" viewBox="0 0 145 16">
+              <path
+                d="M3 12Q56 0 141 6Q99 4 34 13"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              /></svg
+          ></em>
+        </h1>
+        <p class="bio">
+          ECE sophomore at <strong>NIT Calicut</strong> building systems at the intersection of AI, full-stack
+          development, native applications, and intelligent hardware. Building a long-term memory and context
+          infrastructure layer for AI agents through Agentmind and a collaborative multi-agent development
+          workspace through Gridmind. Developed Folio, a local-first digital notebook with handwritten
+          mathematical recognition and cloud synchronization. Developing and maintaining Android and iOS
+          applications for Wiki NITC. Interested in agentic systems, context engineering, system architecture,
+          and open-source development.
+        </p>
+        <div class="hero-links">
+          <div class="shortcut-slot">
+            <nav aria-label="Portfolio shortcuts">
+              <a href="https://github.com/bip-krishna" class="icon" style="--i: 0"
+                ><svg
+                  class="social-btn__icon"
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                  /></svg
+                ><span>GitHub</span><small id="profile" aria-hidden="true" hidden></small></a
+              ><a href="https://www.linkedin.com/in/kkjay/" class="icon" style="--i: 1"
+                ><svg
+                  class="social-btn__icon social-btn__icon--linkedin"
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"
+                  /></svg
+                ><span>LinkedIn</span></a
+              ><a href="#projects" class="icon" style="--i: 2"
+                ><svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path
+                    fill-rule="evenodd"
+                    d="M1.5 8a3 3 0 0 1 3-3H12l3.5 3.5h12a3 3 0 0 1 3 3V25a3 3 0 0 1-3 3h-23a3 3 0 0 1-3-3ZM12 13l-5 5 5 5 1.8-1.8-3.2-3.2 3.2-3.2Zm8 0-1.8 1.8 3.2 3.2-3.2 3.2L20 23l5-5Z"
+                  /></svg
+                ><span>Projects</span></a
+              >
+            </nav>
+          </div>
+          <button type="button" aria-haspopup="dialog" id="resume">View résumé ↗</button
+          ><a href="#work">Experience ↓</a>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="heading">
+          <h2>Selected work</h2>
+          <a href="#github">More on GitHub ↓</a>
+        </div>
+        <div class="gallery">
+          <article class="project">
+            <div class="art">
+              <svg viewBox="0 0 400 230" aria-hidden="true">
+                <g class="window" transform="translate(66,25) rotate(-5 100 50)">
+                  <rect width="215" height="127" rx="9" />
+                  <path d="M1 27h212M17 14h1m10 0h1m10 0h1" />
+                  <text x="120" y="18">main</text>
+                  <path d="m21 46 8 7-8 7m16-3h27m-42 22h97m-97 14h55" />
+                </g>
+                <g transform="translate(139,87) rotate(3 100 50)">
+                  <rect x="4" y="5" width="205" height="118" rx="9" fill="currentColor" />
+                  <rect width="205" height="118" rx="9" />
+                  <path d="M1 27h203M17 14h1m10 0h1m10 0h1" />
+                  <text x="92" y="18">worktree</text>
+                  <path d="M27 49v42m0-10q0-14 20-14t20-16M89 48h82M89 67h50m-50 19h63" fill="none" />
+                  <g fill="var(--accent)">
+                    <circle cx="27" cy="49" r="5" />
+                    <circle cx="27" cy="91" r="5" />
+                    <circle cx="67" cy="49" r="5" />
+                  </g>
+                </g>
+                <path
+                  d="M64 172v12q0 11 12 11h35m-9-9 9 9-9 9M303 64V43q0-10-10-10h-2"
+                  stroke="var(--accent)"
+                  fill="none"
+                />
+              </svg>
+            </div>
+            <div>
+              <p class="meta">Developer tools</p>
+              <h3>
+                <a href="https://github.com/bip-krishna/Gridmind"
+                  >Gridmind <span aria-hidden="true">↗</span></a
+                >
+              </h3>
+              <p>A workspace where coding agents share context and hand off tasks across Git worktrees.</p>
+              <small>TypeScript · Next.js · MCP</small>
+            </div>
+          </article>
+          <article class="project">
+            <div class="art">
+              <svg viewBox="0 0 400 230" aria-hidden="true">
+                <g transform="rotate(-5 200 115)">
+                  <rect x="78" y="25" width="245" height="184" rx="14" fill="currentColor" />
+                  <rect x="75" y="20" width="245" height="184" rx="14" />
+                  <rect x="85" y="30" width="225" height="164" rx="6" stroke-width="1.5" />
+                  <path
+                    d="M110 53h48m-48 12h86m-86 11h62m-62 85h82m-82 11h54m47-14h82m-41-96v112"
+                    stroke="var(--muted)"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="M108 98q6 33 17-2t-10 42m22-29h18m-19 8h16m15-16q9-5 20 22m-18 1 18-26m2-10q8-11 9-4t-9 13h13"
+                    fill="none"
+                    stroke-width="2.5"
+                  />
+                  <path
+                    class="curve"
+                    d="M217 65q35 184 70 0"
+                    stroke="var(--accent)"
+                    stroke-width="4"
+                    fill="none"
+                  />
+                </g>
+                <g transform="rotate(26 314 142)">
+                  <path d="M308 54q7-9 14 0v125l-7 18-7-18Z" />
+                  <path d="M309 177h12m-12-112h12" />
+                </g>
+              </svg>
+            </div>
+            <div>
+              <p class="meta">Native notebook</p>
+              <h3>
+                <a href="https://github.com/bip-krishna/mkdir">Folio <span aria-hidden="true">↗</span></a>
+              </h3>
+              <p>A notebook for iPad, iPhone and Mac. Write an equation by hand and graph it on the page.</p>
+              <small>Swift · PencilKit · Vision</small>
+            </div>
+          </article>
+          <article class="project">
+            <div class="art">
+              <svg viewBox="0 0 400 230" aria-hidden="true">
+                <path d="M34 166h80l100-100h139m-85 126v-40l-101-101H47" fill="none" stroke-width="7" />
+                <path d="M40 105h74l83 83h155" fill="none" stroke="var(--accent)" stroke-width="7" />
+                <g stroke-width="3.5">
+                  <circle cx="34" cy="166" r="7" />
+                  <circle cx="114" cy="166" r="7" />
+                  <circle cx="144" cy="136" r="10" />
+                  <circle cx="197" cy="84" r="10" />
+                  <circle cx="290" cy="66" r="7" />
+                  <circle cx="353" cy="66" r="7" />
+                  <circle cx="268" cy="188" r="10" />
+                  <circle cx="268" cy="152" r="7" />
+                  <circle cx="47" cy="51" r="7" />
+                  <circle cx="40" cy="105" r="7" />
+                  <circle cx="352" cy="188" r="7" />
+                </g>
+                <g class="train" transform="translate(276 17)">
+                  <rect width="63" height="36" rx="9" />
+                  <rect x="8" y="8" width="47" height="13" rx="3" fill="var(--accent)" />
+                  <path d="M23 9v11m17-11v11M10 29h4m34 0h4M11 38v4m41-4v4" />
+                </g>
+              </svg>
+            </div>
+            <div>
+              <p class="meta">Transit simulation</p>
+              <h3>
+                <a href="https://github.com/bip-krishna/Metromind_ai"
+                  >MetroMind AI <span aria-hidden="true">↗</span></a
+                >
+              </h3>
+              <p>A Kochi Metro simulator that predicts passenger demand and explains how stations respond.</p>
+              <small>Solo finalist · Top 7 of 100+ teams</small>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="work">
+        <div class="heading"><h2>Experience</h2></div>
+        <details open>
+          <summary>Wiki NITC <span>Maintainer &amp; developer</span><small>Completed</small></summary>
+          <p>
+            I worked on the campus wiki’s Android and iOS apps, shipped the Android alpha and published
+            OpenCode Wiki, a CLI connecting coding agents to 26 MediaWiki tools.
+          </p>
+        </details>
+        <details>
+          <summary>Tathva ’26 <span>Frontend developer</span><small>Sep – Oct 2026</small></summary>
+          <p>I contributed to the official festival website and the Campus Ambassador platform.</p>
+        </details>
+        <details>
+          <summary>ECSOC / GSSoC <span>Open-source contributor</span><small>Jun – Aug 2026</small></summary>
+          <p>I contributed changes to community projects and worked with maintainers on reviews.</p>
+        </details>
+        <details>
+          <summary>BSERC <span>Research intern</span><small>Nov 2025 – Jan 2026</small></summary>
+          <p>
+            I modelled a three-joint robotic arm and tested its motion in MATLAB and Simulink during the
+            DEF-SPACE winter internship.
+          </p>
+        </details>
+      </section>
+      <section id="github">
+        <div class="heading">
+          <h2>From GitHub</h2>
+          <a href="https://github.com/bip-krishna">All repositories ↗</a>
+        </div>
+        <small id="status" role="status">Checking for updates…</small>
+        <div id="repos"></div>
+        <button id="more" aria-controls="repos" aria-expanded="false" hidden>Show more ↓</button>
+      </section>
+      <section id="contact">
+        <svg
+          class="mascot"
+          viewBox="0 0 410 394"
+          fill="var(--paper)"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <ellipse cx="202" cy="362" rx="137" ry="9" fill="currentColor" stroke="none" />
+          <!-- Legs and canvas shoes -->
+          <path d="M140 260q-17 25-14 64m90-68q-6 28 9 61" fill="none" stroke-width="19" />
+          <g id="shoe">
+            <path d="M144 315q-15-9-36-2l-8 10c-30-2-52 8-51 26l1 7q5 9 91 2 8-2 7-14Z" />
+            <path
+              d="M49 347q43 5 98-3m-46-21q9-1 14 8m-26-7q8 1 12 8m-33-6q18 2 18 22"
+              fill="none"
+              stroke-width="3.5"
+            />
+            <path d="M106 315q17 7 36 0" fill="none" stroke-width="4" />
+            <circle cx="132" cy="333" r="3" fill="currentColor" stroke="none" />
+          </g>
+          <use href="#shoe" transform="translate(242 -3) rotate(2) scale(-1 1) translate(-106 0)" />
+          <!-- Cable arms -->
+          <path d="M104 185Q22 184 48 267M252 210q82 47 89-58" fill="none" stroke-width="17" />
+          <path d="M35 253q14 3 28-8l7 12-29 13Z" />
+          <path d="M40 265q12-1 25-10 18 4 20 16 2 8-8 10l-2 13q-3 10-12 7-13 5-19-3-10-2-11-15-2-9 7-18Z" />
+          <path d="M78 281q-8 0-12-6m-3 26-2-13m-17 10-1-12" fill="none" stroke-width="3.5" />
+          <g class="wave">
+            <path
+              d="M325 150q-15-13-16-24-13-23-1-28 7-3 17 15l-4-37q-2-11 6-12 10-2 13 38l6-36q3-11 11-7 8 2-1 46l13-22q6-8 12-3 7 5-8 32-1 29-21 39Z"
+            />
+            <path d="M325 114q20 2 18 20m-6-22 16-3" fill="none" stroke-width="4" />
+            <path d="M321 143q19 7 37 3l-1 14q-16 6-38-3Z" />
+            <path d="M303 60l-10-12m24 1-3-16m56 14 8-10" stroke="var(--accent)" stroke-width="4" />
+          </g>
+          <g transform="rotate(-6 176 177)">
+            <!-- Monitor case and vents -->
+            <path
+              d="M88 91 228 75q12-1 23 4l40 20q11 6 11 20v120q0 12-12 18l-48 20-132-25Z"
+              fill="var(--paper-2)"
+            />
+            <path
+              d="m238 82 39 24q10 6 10 20v128m-28-122 14 3m-14 8 14 3m-14 8 14 3m-14 8 14 3m-14 8 14 3"
+              fill="none"
+              stroke-width="4"
+            />
+            <path d="M70 111q0-20 20-20h137q20 0 20 20v148q0 19-19 19H90q-20 0-20-19Z" />
+            <path
+              d="M87 127q1-15 16-16 57-5 109 0 17 1 18 18 3 34-1 69-2 16-17 17-54 5-109 0-15-1-16-18-4-35 0-70Z"
+              fill="currentColor"
+            />
+            <g class="face" stroke="var(--paper)" fill="none">
+              <path d="M131 146v16m48-16v16" stroke-width="11" />
+              <path d="M141 179q13 15 27 0" />
+            </g>
+            <path
+              d="M98 144v-14q0-7 9-7l21-1"
+              fill="none"
+              stroke="var(--paper)"
+              opacity=".55"
+              stroke-width="3.5"
+            />
+            <path d="M171 239h54" stroke-width="7" />
+            <circle cx="98" cy="245" r="7" fill="var(--accent)" stroke-width="3" />
+            <path d="M115 242h9m-9 7h9" stroke-width="3" />
+            <path d="M170 80 183 43" fill="none" />
+            <circle cx="184" cy="38" r="10" fill="var(--accent)" />
+            <path d="M154 84v-4q1-6 8-6h19q8 0 9 7Z" fill="currentColor" />
+          </g>
+        </svg>
+        <div>
+          <h2>Get in touch</h2>
+          <a class="email" href="mailto:krishnakumar789612@gmail.com">krishnakumar789612@gmail.com ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Krishna Kumar Jha <a id="skills" href="achievements.html#skills">Skills &amp; achievements ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog id="resume-modal" aria-labelledby="cv-head">
+      <form method="dialog"><button aria-label="Close résumé">×</button></form>
+      <h2 id="cv-head">Krishna Kumar Jha</h2>
+      <p>Electronics &amp; Communication Engineering<br />NIT Calicut · Class of 2029 · CGPA 8.83/10</p>
+      <h3>Selected projects</h3>
+      <p>Gridmind · Folio · MetroMind AI</p>
+      <h3>Experience</h3>
+      <p>Wiki NITC · Tathva ’26 · ECSOC / GSSoC · BSERC</p>
+      <h3>Highlights</h3>
+      <p>
+        Top 7 solo finalist at the Kochi Metro Hackathon. Built an admissions queue system in 36 hours with a
+        team of four at code.INIT().
       </p>
-      <div class="hero__actions" style="position: relative; z-index: 100;">
-        <a class="button" href="#projects">View Projects</a>
+      <a id="pdf" href="achievements.html">Education, skills &amp; achievements ↗</a>
+    </dialog>
 
-        <!-- GitHub with Preview Hovercard -->
-        <div class="social-preview-wrapper" data-platform="github" style="position: relative; z-index: 50;">
-          <a class="button button--ghost social-btn" href="https://github.com/bip-krishna" target="_blank"
-            rel="noreferrer" aria-label="GitHub profile">
-            <svg class="social-btn__icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-            </svg>
-            <span>GitHub</span>
-          </a>
-
-          <!-- GitHub Preview Hovercard -->
-          <div class="hovercard hovercard--github" style="top: calc(100% + 14px) !important; bottom: auto !important; z-index: 9999999 !important;" role="tooltip" aria-hidden="true">
-            <div class="hovercard__caret"></div>
-            <div class="hovercard__banner hovercard__banner--github">
-              <div class="hovercard__badge">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                <span>bip-krishna</span>
-              </div>
-            </div>
-
-            <div class="hovercard__body">
-              <div class="hovercard__profile-row">
-                <img class="hovercard__avatar" src="https://github.com/bip-krishna.png" alt="Krishna Jha" width="48" height="48" loading="lazy" />
-                <div class="hovercard__names">
-                  <strong class="hovercard__name gh-card-name">Krishna Jha</strong>
-                  <span class="hovercard__handle gh-card-handle">@bip-krishna</span>
-                </div>
-              </div>
-
-              <p class="hovercard__bio gh-card-bio">ECE at NIT Calicut ('29). Building full-stack systems, robotics simulations, and open-source tooling.</p>
-
-              <div class="hovercard__meta-line">
-                <span class="hovercard__meta-item">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                  <span class="gh-card-location">NIT Calicut, India</span>
-                </span>
-              </div>
-
-              <div class="hovercard__stats-grid">
-                <div class="hovercard__stat">
-                  <span class="hovercard__stat-val gh-card-repos">12+</span>
-                  <span class="hovercard__stat-lbl">Repos</span>
-                </div>
-                <div class="hovercard__stat">
-                  <span class="hovercard__stat-val gh-card-followers">18+</span>
-                  <span class="hovercard__stat-lbl">Followers</span>
-                </div>
-                <div class="hovercard__stat">
-                  <span class="hovercard__stat-val gh-card-stars">★ 5+</span>
-                  <span class="hovercard__stat-lbl">Stars</span>
-                </div>
-              </div>
-
-              <div class="hovercard__pinned-preview">
-                <span class="hovercard__pinned-title">Featured Repos</span>
-                <div class="hovercard__chips">
-                  <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#3572A5"></span>Token-System</span>
-                  <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#f1e05a"></span>IC-KIT</span>
-                  <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#3178c6"></span>Repolens-AI</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="hovercard__footer">
-              <a class="hovercard__cta hovercard__cta--github" href="https://github.com/bip-krishna" target="_blank" rel="noreferrer">
-                <span>Open GitHub Profile</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
+    <dialog id="project-modal" aria-labelledby="project-name">
+      <div id="modal-content">
+        <div class="project-head">
+          <form method="dialog"><button id="modal-close" aria-label="Close project">×</button></form>
+          <h2 id="project-name"></h2>
+          <div class="project-links">
+            <a id="repository" target="_blank" rel="noopener">View repository ↗</a>
+            <a id="demo" target="_blank" rel="noopener" hidden>Live demo ↗</a>
+            <small id="stats"></small>
           </div>
         </div>
-
-        <!-- LinkedIn with Preview Hovercard -->
-        <div class="social-preview-wrapper" data-platform="linkedin" style="position: relative; z-index: 50;">
-          <a class="button button--ghost social-btn" href="https://www.linkedin.com/in/krishnajha29/" target="_blank"
-            rel="noreferrer" aria-label="LinkedIn profile">
-            <svg class="social-btn__icon social-btn__icon--linkedin" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/>
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-
-          <!-- LinkedIn Preview Hovercard -->
-          <div class="hovercard hovercard--linkedin" style="top: calc(100% + 14px) !important; bottom: auto !important; z-index: 9999999 !important;" role="tooltip" aria-hidden="true">
-            <div class="hovercard__caret"></div>
-            <div class="hovercard__banner hovercard__banner--linkedin">
-              <div class="hovercard__badge hovercard__badge--linkedin">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/></svg>
-                <span>in/krishnajha29</span>
-              </div>
-            </div>
-
-            <div class="hovercard__body">
-              <div class="hovercard__profile-row">
-                <div class="hovercard__avatar-wrap">
-                  <img class="hovercard__avatar" src="https://github.com/bip-krishna.png" alt="Krishna Jha" width="48" height="48" loading="lazy" />
-                  <span class="hovercard__in-badge">in</span>
-                </div>
-                <div class="hovercard__names">
-                  <div class="hovercard__name-line">
-                    <strong class="hovercard__name">Krishna Jha</strong>
-                    <span class="hovercard__check-badge" title="Verified Profile">✓</span>
-                  </div>
-                  <span class="hovercard__handle">Krishna Kumar Jha · 1st</span>
-                </div>
-              </div>
-
-              <p class="hovercard__bio">Electronics &amp; Communication Engineering at <strong>NIT Calicut</strong> (2025–2029) · Research Intern at <strong>BSERC</strong>.</p>
-
-              <div class="hovercard__credentials">
-                <div class="hovercard__credential">
-                  <span class="hovercard__cred-icon">🏛️</span>
-                  <span>National Institute of Technology Calicut</span>
-                </div>
-                <div class="hovercard__credential">
-                  <span class="hovercard__cred-icon">🚀</span>
-                  <span>Research Intern · BSERC (Robotics &amp; Space)</span>
-                </div>
-                <div class="hovercard__credential">
-                  <span class="hovercard__cred-icon">⚡</span>
-                  <span>Open Source Ambassador · Wiki NITC Admin</span>
-                </div>
-              </div>
-
-              <div class="hovercard__meta-line hovercard__meta-line--linkedin">
-                <span>📍 Calicut, Kerala, India</span>
-                <span class="hovercard__dot">•</span>
-                <span class="hovercard__conn">500+ connections</span>
-              </div>
-            </div>
-
-            <div class="hovercard__footer">
-              <a class="hovercard__cta hovercard__cta--linkedin" href="https://www.linkedin.com/in/krishnajha29/" target="_blank" rel="noreferrer">
-                <span>Connect on LinkedIn</span>
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
+        <div class="tabs" role="tablist" aria-label="Project details">
+          <button role="tab" id="tab-readme" aria-controls="readme-panel" data-modal-tab="readme">
+            README
+          </button>
+          <button role="tab" id="tab-structure" aria-controls="structure-panel" data-modal-tab="structure">
+            File tree
+          </button>
+          <button role="tab" id="tab-chat" aria-controls="chat-panel" data-modal-tab="chat">Code Chat</button>
+        </div>
+        <div role="tabpanel" aria-labelledby="tab-readme" id="readme-panel" tabindex="0" class="prose">
+          <small id="topics"></small>
+          <p id="repo-description"></p>
+          <aside id="ai-summary" hidden>
+            <small>AI summary</small>
+            <div></div>
+          </aside>
+          <div id="modal-readme"></div>
+        </div>
+        <div role="tabpanel" aria-labelledby="tab-structure" id="structure-panel" tabindex="0" hidden>
+          <div id="modal-file-tree"></div>
+        </div>
+        <div role="tabpanel" aria-labelledby="tab-chat" id="chat-panel" hidden>
+          <div id="chat-messages" class="prose" role="log" aria-label="Conversation"></div>
+          <form id="chat-form">
+            <input
+              id="chat-input"
+              aria-label="Ask about this repository"
+              autocomplete="off"
+              placeholder="Ask about the code…"
+              required
+            />
+            <button id="chat-submit" aria-label="Send question">Send ↑</button>
+          </form>
         </div>
       </div>
-      <div class="hero__meta">
-        <span>CGPA 8.83 / 10</span>
-        <span class="hero__meta-dot" aria-hidden="true"></span>
-        <span>Class of 2029</span>
-        <span class="hero__meta-dot" aria-hidden="true"></span>
-        <span>JEE Advanced qualifier</span>
-        <span class="hero__meta-dot" aria-hidden="true"></span>
-        <span>Open to internships</span>
-      </div>
-    </section>
-
-    <section class="section about" id="about" style="position: relative; z-index: 1;">
-      <div class="section-heading reveal">
-        <p class="eyebrow">01 · About</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="about__layout">
-        <div class="about__bio reveal">
-          <p class="about__lead">
-            I'm <strong>Krishna Kumar Jha</strong>, an Electronics &amp; Communication Engineering
-            undergraduate at NIT Calicut (Class of 2029).
-          </p>
-          <p>
-            I work across the stack — React, TypeScript, Node.js, and REST APIs on the software
-            side; circuit analysis, semiconductor devices, and signals on the engineering side.
-            I value code that is reliable, readable, and shipped on time.
-          </p>
-          <p>
-            I contribute to open source and campus communities (Wiki NITC, ECSOC, GSSOC) and am
-            currently exploring robotics and space systems research through an internship at BSERC.
-          </p>
-          <p class="about__note">
-            Open to internships, research projects, and collaboration. My full record is on the
-            <a href="achievements.html">achievements page</a>, and I'm reachable via
-            <a href="mailto:krishnakumar789612@gmail.com">email</a>.
-          </p>
-        </div>
-        <aside class="about__facts reveal" aria-label="Quick facts">
-          <div class="about__fact">
-            <span>Degree</span>
-            <strong>B.Tech ECE · 2025–2029</strong>
-          </div>
-          <div class="about__fact">
-            <span>Institution</span>
-            <strong>NIT Calicut</strong>
-          </div>
-          <div class="about__fact">
-            <span>CGPA</span>
-            <strong class="accent">8.83 / 10</strong>
-          </div>
-          <div class="about__fact">
-            <span>Entrance</span>
-            <strong>JEE Advanced</strong>
-          </div>
-          <div class="about__fact">
-            <span>Focus</span>
-            <strong>Full-stack · Embedded · UI engineering</strong>
-          </div>
-          <div class="about__fact">
-            <span>Status</span>
-            <strong>BSERC Research Intern</strong>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section work" id="work">
-      <div class="section-heading reveal">
-        <p class="eyebrow">02 · Experience</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="work__layout reveal">
-        <nav class="work__tabs" role="tablist" aria-label="Work experience tabs">
-          <button class="work__tab is-active" role="tab" aria-selected="true" data-tab="w1">BSERC</button>
-          <button class="work__tab" role="tab" aria-selected="false" data-tab="w2">Wiki NITC</button>
-          <button class="work__tab" role="tab" aria-selected="false" data-tab="w3">ECSOC</button>
-          <button class="work__tab" role="tab" aria-selected="false" data-tab="w4">GSSOC</button>
-        </nav>
-        <div class="work__panels">
-
-          <article class="work__panel is-active" data-panel="w1">
-            <h3><span class="work__role">Research Intern</span> <span class="work__at">at</span> <a
-                class="work__company" href="#" target="_blank" rel="noreferrer">BSERC</a></h3>
-            <p class="work__date">Nov 2025 – Jan 2026</p>
-            <ul class="work__list">
-              <li>Explored multiple high-impact domains including drones, aircraft design, robotics, rocketry, and space
-                systems.</li>
-              <li>Designed and simulated a 3-DOF robotic manipulator arm with MATLAB &amp; Simulink, focusing on
-                kinematic modeling, motion planning, and system visualization.</li>
-              <li>Developed control logic and ran simulation-based tests to validate robotic motion and task execution.
-              </li>
-              <li>Worked in a structured research environment emphasizing innovation and grassroots technology
-                development.</li>
-            </ul>
-          </article>
-
-          <article class="work__panel" data-panel="w2">
-            <h3><span class="work__role">Wiki Admin</span> <span class="work__at">at</span> <a class="work__company"
-                href="https://github.com/bip-krishna/opencode" target="_blank" rel="noreferrer">Wiki NITC</a></h3>
-            <p class="work__date">May 2026 – Present</p>
-            <ul class="work__list">
-              <li>Made MCP installation easier for the campus wiki by integrating it into a fork of opencode —
-                <code>npx @bip-krishna/opencode-wiki</code>.
-              </li>
-              <li>Organized unstructured campus data by designing reusable content templates.</li>
-              <li>Maintaining the upstream fork at
-                <a class="work__cert" href="https://github.com/bip-krishna/opencode" target="_blank"
-                  rel="noreferrer">github.com/bip-krishna/opencode</a>.
-              </li>
-            </ul>
-          </article>
-
-          <article class="work__panel" data-panel="w3">
-            <h3><span class="work__role">Contributor &amp; Ambassador</span> <span class="work__at">at</span> <a
-                class="work__company" href="https://summerofcode.xyz/id-card/wbtq0niit" target="_blank"
-                rel="noreferrer">ECSOC</a></h3>
-            <p class="work__date">June 2026 – Present</p>
-            <ul class="work__list">
-              <li>Contributed to open-source projects by resolving issues, implementing features, and submitting pull
-                requests with Git and GitHub.</li>
-              <li>Collaborated with maintainers through code reviews, version control, and issue tracking.</li>
-              <li>Representing and promoting the ECSOC community as an ambassador at NIT Calicut.</li>
-            </ul>
-          </article>
-
-          <article class="work__panel" data-panel="w4">
-            <h3><span class="work__role">Contributor &amp; Ambassador</span> <span class="work__at">at</span> <a
-                class="work__company" href="#" target="_blank" rel="noreferrer">GSSOC</a></h3>
-            <p class="work__date">June 2026 – Present</p>
-            <ul class="work__list">
-              <li>Contributed to open-source projects by resolving issues, implementing features, and submitting pull
-                requests with Git and GitHub.</li>
-              <li>Collaborated with maintainers through code reviews, version control, and issue tracking.</li>
-              <li>Representing and promoting the GSSOC community as an ambassador at NIT Calicut.</li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="section-heading reveal">
-        <p class="eyebrow">03 · Projects</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="project-grid" id="project-grid"></div>
-      <div class="projects__actions" id="projects-actions"></div>
-    </section>
-
-    <section class="section skills" id="skills">
-      <div class="section-heading reveal">
-        <p class="eyebrow">04 · Skills</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="skills__layout">
-        <article class="skill-panel reveal">
-          <h3>Software Development</h3>
-          <div class="pill-row">
-            <span class="pill">React.js</span>
-            <span class="pill">Next.js</span>
-            <span class="pill">TypeScript</span>
-            <span class="pill">JavaScript</span>
-            <span class="pill">Node.js</span>
-            <span class="pill">Express.js</span>
-            <span class="pill">REST APIs</span>
-          </div>
-        </article>
-        <article class="skill-panel reveal">
-          <h3>Electronics &amp; Engineering</h3>
-          <div class="pill-row">
-            <span class="pill">Semiconductor Devices</span>
-            <span class="pill">Analog Electronics</span>
-            <span class="pill">Digital Electronics</span>
-            <span class="pill">Communication Systems</span>
-            <span class="pill">MOSFET &amp; BJT</span>
-            <span class="pill">Signals &amp; Systems</span>
-            <span class="pill">Circuit Analysis</span>
-          </div>
-        </article>
-        <article class="skill-panel reveal">
-          <h3>Creative &amp; Interface</h3>
-          <div class="pill-row">
-            <span class="pill">UI Engineering</span>
-            <span class="pill">Design Systems</span>
-            <span class="pill">Motion Design</span>
-            <span class="pill">3D Web Concepts</span>
-            <span class="pill">Figma</span>
-            <span class="pill">Interactive Prototyping</span>
-          </div>
-        </article>
-        <article class="skill-panel reveal">
-          <h3>Tools &amp; Platforms</h3>
-          <div class="pill-row">
-            <span class="pill">Git &amp; GitHub</span>
-            <span class="pill">VS Code</span>
-            <span class="pill">Vercel</span>
-            <span class="pill">Firebase</span>
-            <span class="pill">Postman</span>
-            <span class="pill">Docker</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section teaser" id="achievements">
-      <div class="section-heading reveal">
-        <p class="eyebrow">05 · Achievements</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="teaser__grid">
-        <article class="teaser__item reveal">
-          <p class="teaser__kicker">Academic</p>
-          <h3>JEE Advanced qualifier</h3>
-          <p>Cleared the national-level engineering entrance, now studying at NIT Calicut.</p>
-        </article>
-        <article class="teaser__item reveal">
-          <p class="teaser__kicker">Research</p>
-          <h3>BSERC Research Intern</h3>
-          <p>Robotics, rocketry, and space systems — built and simulated a 3-DOF robotic arm in MATLAB.</p>
-        </article>
-        <article class="teaser__item reveal">
-          <p class="teaser__kicker">Community</p>
-          <h3>Lead roles on campus</h3>
-          <p>Wiki NITC admin and contributor/ambassador for ECSOC and GSSOC open-source programs.</p>
-        </article>
-      </div>
-      <div class="teaser__actions reveal">
-        <a class="button button--ghost" href="achievements.html">View all achievements</a>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="section-heading reveal">
-        <p class="eyebrow">06 · Contact</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="contact__card reveal">
-        <p class="contact__label">Email</p>
-        <a class="contact__email" href="mailto:krishnakumar789612@gmail.com">krishnakumar789612@gmail.com</a>
-        <p class="contact__hint">Open to collaborations, internships, and research opportunities.</p>
-        <div class="contact__links">
-          <!-- GitHub with Preview Hovercard (Top) -->
-          <div class="social-preview-wrapper" data-platform="github">
-            <a class="button button--ghost social-btn" href="https://github.com/bip-krishna" target="_blank"
-              rel="noreferrer" aria-label="GitHub profile">
-              <svg class="social-btn__icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
-
-            <!-- GitHub Preview Hovercard (Top) -->
-            <div class="hovercard hovercard--top hovercard--github" role="tooltip" aria-hidden="true">
-              <div class="hovercard__caret"></div>
-              <div class="hovercard__banner hovercard__banner--github">
-                <div class="hovercard__badge">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                  <span>bip-krishna</span>
-                </div>
-              </div>
-
-              <div class="hovercard__body">
-                <div class="hovercard__profile-row">
-                  <img class="hovercard__avatar" src="https://github.com/bip-krishna.png" alt="Krishna Jha" width="48" height="48" loading="lazy" />
-                  <div class="hovercard__names">
-                    <strong class="hovercard__name gh-card-name">Krishna Jha</strong>
-                    <span class="hovercard__handle gh-card-handle">@bip-krishna</span>
-                  </div>
-                </div>
-
-                <p class="hovercard__bio gh-card-bio">ECE at NIT Calicut ('29). Building full-stack systems, robotics simulations, and open-source tooling.</p>
-
-                <div class="hovercard__meta-line">
-                  <span class="hovercard__meta-item">
-                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <span class="gh-card-location">NIT Calicut, India</span>
-                  </span>
-                </div>
-
-                <div class="hovercard__stats-grid">
-                  <div class="hovercard__stat">
-                    <span class="hovercard__stat-val gh-card-repos">12+</span>
-                    <span class="hovercard__stat-lbl">Repos</span>
-                  </div>
-                  <div class="hovercard__stat">
-                    <span class="hovercard__stat-val gh-card-followers">18+</span>
-                    <span class="hovercard__stat-lbl">Followers</span>
-                  </div>
-                  <div class="hovercard__stat">
-                    <span class="hovercard__stat-val gh-card-stars">★ 5+</span>
-                    <span class="hovercard__stat-lbl">Stars</span>
-                  </div>
-                </div>
-
-                <div class="hovercard__pinned-preview">
-                  <span class="hovercard__pinned-title">Featured Repos</span>
-                  <div class="hovercard__chips">
-                    <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#3572A5"></span>Token-System</span>
-                    <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#f1e05a"></span>IC-KIT</span>
-                    <span class="hovercard__chip"><span class="hovercard__chip-dot" style="background:#3178c6"></span>Repolens-AI</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="hovercard__footer">
-                <a class="hovercard__cta hovercard__cta--github" href="https://github.com/bip-krishna" target="_blank" rel="noreferrer">
-                  <span>Open GitHub Profile</span>
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- LinkedIn with Preview Hovercard (Top) -->
-          <div class="social-preview-wrapper" data-platform="linkedin">
-            <a class="button button--ghost social-btn" href="https://www.linkedin.com/in/krishnajha29/" target="_blank"
-              rel="noreferrer" aria-label="LinkedIn profile">
-              <svg class="social-btn__icon social-btn__icon--linkedin" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-
-            <!-- LinkedIn Preview Hovercard (Top) -->
-            <div class="hovercard hovercard--top hovercard--linkedin" role="tooltip" aria-hidden="true">
-              <div class="hovercard__caret"></div>
-              <div class="hovercard__banner hovercard__banner--linkedin">
-                <div class="hovercard__badge hovercard__badge--linkedin">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/></svg>
-                  <span>in/krishnajha29</span>
-                </div>
-              </div>
-
-              <div class="hovercard__body">
-                <div class="hovercard__profile-row">
-                  <div class="hovercard__avatar-wrap">
-                    <img class="hovercard__avatar" src="https://github.com/bip-krishna.png" alt="Krishna Jha" width="48" height="48" loading="lazy" />
-                    <span class="hovercard__in-badge">in</span>
-                  </div>
-                  <div class="hovercard__names">
-                    <div class="hovercard__name-line">
-                      <strong class="hovercard__name">Krishna Jha</strong>
-                      <span class="hovercard__check-badge" title="Verified Profile">✓</span>
-                    </div>
-                    <span class="hovercard__handle">Krishna Kumar Jha · 1st</span>
-                  </div>
-                </div>
-
-                <p class="hovercard__bio">Electronics &amp; Communication Engineering at <strong>NIT Calicut</strong> (2025–2029) · Research Intern at <strong>BSERC</strong>.</p>
-
-                <div class="hovercard__credentials">
-                  <div class="hovercard__credential">
-                    <span class="hovercard__cred-icon">🏛️</span>
-                    <span>National Institute of Technology Calicut</span>
-                  </div>
-                  <div class="hovercard__credential">
-                    <span class="hovercard__cred-icon">🚀</span>
-                    <span>Research Intern · BSERC (Robotics &amp; Space)</span>
-                  </div>
-                  <div class="hovercard__credential">
-                    <span class="hovercard__cred-icon">⚡</span>
-                    <span>Open Source Ambassador · Wiki NITC Admin</span>
-                  </div>
-                </div>
-
-                <div class="hovercard__meta-line hovercard__meta-line--linkedin">
-                  <span>📍 Calicut, Kerala, India</span>
-                  <span class="hovercard__dot">•</span>
-                  <span class="hovercard__conn">500+ connections</span>
-                </div>
-              </div>
-
-              <div class="hovercard__footer">
-                <a class="hovercard__cta hovercard__cta--linkedin" href="https://www.linkedin.com/in/krishnajha29/" target="_blank" rel="noreferrer">
-                  <span>Connect on LinkedIn</span>
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Krishna Jha. Built with HTML, CSS, and JavaScript.</p>
-  </footer>
-
-  <div class="modal" id="project-modal" aria-hidden="true">
-    <div class="modal__backdrop" data-close="true"></div>
-    <div class="modal__panel">
-      <button class="modal__close" id="modal-close" aria-label="Close project details">×</button>
-      <div id="modal-content"></div>
-    </div>
-  </div>
-
-  <script src="./script.js?v=5.0"></script>
-</body>
-
+    </dialog>
+    <script src="./script.js?v=6"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/markdown-it@14.3.3/dist/markdown-it.min.js"
+      integrity="sha384-LBg3cu/4PwcPBsol9jWL9Urcnre7UF0sm8zsSI3GeaqIeBt8Pb/EFybhfnkqzEF8"
+      crossorigin="anonymous"
+      async
+    ></script>
+    <script src="./projects.js?v=6"></script>
+  </body>
 </html>

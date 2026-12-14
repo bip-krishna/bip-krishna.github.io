@@ -1,164 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Krishna Kumar Jha · Education &amp; achievements</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='1' y='1' width='18' height='18' rx='4' fill='teal'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,60,500;1,60,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <meta
+      name="description"
+      content="Krishna Kumar Jha’s portfolio. Electronics and Communication Engineering at NIT Calicut, developer tools, native apps and intelligent hardware."
+    />
+    <link rel="stylesheet" href="./styles.css?v=6" />
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <a class="back" href="./">← Portfolio</a>
+      <span class="location">Calicut, India <time id="clock"></time></span
+      ><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg
+          viewBox="0 0 24 24"
+          width="23"
+          height="23"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+          <g class="sun">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+          </g>
+        </svg>
+      </button>
+    </header>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achievements — Krishna Jha</title>
-  <meta name="description"
-    content="Achievements, research, community roles, and technical interests of Krishna Jha — ECE student at NIT Calicut." />
-  <meta name="color-scheme" content="light" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-
-<body>
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
-  </div>
-
-  <header class="site-header">
-    <a class="brand" href="index.html#top">
-      <span class="brand__mark" aria-hidden="true">KJ</span>
-      <span class="brand__text">
-        <strong>Krishna Jha</strong>
-        <small>ECE · Full-stack · NIT Calicut</small>
-      </span>
-    </a>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
-      aria-controls="main-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <nav class="nav" id="main-nav" aria-label="Primary">
-      <a href="index.html#about">About</a>
-      <a href="index.html#work">Experience</a>
-      <a href="index.html#projects">Projects</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="achievements.html" aria-current="page">Achievements</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="section page-head reveal">
-      <p class="eyebrow">Achievements</p>
-      <h1>Selected achievements, roles, and technical interests.</h1>
-      <p class="page-head__lede">
-        The summary is on the homepage; the full record lives here. Updated as of 2026.
+    <main class="cv">
+      <h1>Krishna Kumar <em>Jha</em></h1>
+      <p>
+        Electronics and Communication Engineering · NIT Calicut<br />
+        <a href="mailto:krishnakumar789612@gmail.com">krishnakumar789612@gmail.com</a>
       </p>
-    </section>
-
-    <section class="section ach">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Academics</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <ul class="ach-list">
-        <li class="ach-item reveal">
-          <span class="ach-item__year">2025 – 2029</span>
-          <div class="ach-item__body">
-            <strong>B.Tech in Electronics &amp; Communication Engineering</strong>
-            <span><span class="ach-item__org">NIT Calicut</span> — CGPA 8.83 / 10. Foundation in semiconductors,
-              communication systems, and modern computational technologies.</span>
-          </div>
-        </li>
-        <li class="ach-item reveal">
-          <span class="ach-item__year">2025</span>
-          <div class="ach-item__body">
-            <strong>JEE Advanced qualified</strong>
-            <span>Cleared the national-level engineering entrance examination for admission to NITs and IITs.</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section ach">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Research &amp; Internships</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <ul class="ach-list">
-        <li class="ach-item reveal">
-          <span class="ach-item__year">Nov 2025 – Jan 2026</span>
-          <div class="ach-item__body">
-            <strong>Research Intern <span class="ach-item__org">— BSERC</span></strong>
-            <span>Worked across drones, aircraft design, robotics, rocketry, and space systems. Designed and simulated a
-              3-DOF robotic manipulator arm in MATLAB &amp; Simulink, covering kinematic modeling, motion planning, and
-              control-logic validation.</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section ach">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Community &amp; Leadership</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <ul class="ach-list">
-        <li class="ach-item reveal">
-          <span class="ach-item__year">May 2026 – Present</span>
-          <div class="ach-item__body">
-            <strong>Admin <span class="ach-item__org">— Wiki NITC</span></strong>
-            <span>Integrated MCP installation into a fork of opencode so campus data tools install in one command —
-              <code>npx @bip-krishna/opencode-wiki</code>. Maintains
-              <a href="https://github.com/bip-krishna/opencode" target="_blank" rel="noreferrer">github.com/bip-krishna/opencode</a>
-              and organized unstructured campus data into reusable content templates.</span>
-          </div>
-        </li>
-        <li class="ach-item reveal">
-          <span class="ach-item__year">Jun 2026 – Present</span>
-          <div class="ach-item__body">
-            <strong>Contributor &amp; Ambassador <span class="ach-item__org">— ECSOC</span></strong>
-            <span>Resolved issues, implemented features, and submitted pull requests using Git and GitHub. Collaborated
-              through code reviews and issue tracking, and promotes the ECSOC community at NIT Calicut.</span>
-          </div>
-        </li>
-        <li class="ach-item reveal">
-          <span class="ach-item__year">Jun 2026 – Present</span>
-          <div class="ach-item__body">
-            <strong>Contributor &amp; Ambassador <span class="ach-item__org">— GSSOC</span></strong>
-            <span>Open-source contributor — issues, features, and pull requests — collaborating with maintainers across
-              code reviews and version control, while representing the GSSOC community at NIT Calicut.</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section ach">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Technical Interests</p>
-        <div class="section-heading__rule"></div>
-      </div>
-      <div class="ach__interests reveal">
-        <div class="pill-row">
-          <span class="pill">Full-stack development</span>
-          <span class="pill">Semiconductor devices</span>
-          <span class="pill">Embedded systems</span>
-          <span class="pill">Interactive web &amp; UI engineering</span>
-          <span class="pill">Communication systems</span>
-          <span class="pill">Signals &amp; systems</span>
-          <span class="pill">Robotics &amp; control</span>
-        </div>
-        <p style="margin:1.1rem 0 0;color:var(--ink-2);font-size:0.95rem;line-height:1.7;">
-          I enjoy combining engineering fundamentals with software — from MOS capacitors and circuit analysis to
-          cursor-reactive interfaces and full-stack products.
+      <section>
+        <div class="heading"><h2>Education</h2></div>
+        <h3>National Institute of Technology Calicut</h3>
+        <p>B.Tech in Electronics and Communication Engineering · 2025–2029 · CGPA 8.83/10</p>
+        <h3>CMJ Institute of Education</h3>
+        <p>Class XII · 2025 · 92.8% · First in the school zone</p>
+      </section>
+      <section id="achievements">
+        <div class="heading"><h2>Achievements</h2></div>
+        <h3>Kochi Metro Hackathon</h3>
+        <p>
+          Reached the top seven as a solo finalist among 100+ teams with
+          <a href="./#projects">MetroMind AI</a>, a simulator for Kochi Metro.
         </p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Krishna Jha. <a href="index.html">Back to homepage</a></p>
-  </footer>
-
-  <script src="./script.js"></script>
-</body>
-
+        <h3>code.INIT()</h3>
+        <p>Built an admissions reporting and queue management system in 36 hours with a team of four.</p>
+        <h3>JEE Advanced</h3>
+        <p>Qualified in 2025.</p>
+      </section>
+      <section id="skills">
+        <div class="heading"><h2>Technical skills</h2></div>
+        <dl>
+          <dt>Languages</dt>
+          <dd>Python, C++, TypeScript, JavaScript, Swift, SQL</dd>
+          <dt>AI systems</dt>
+          <dd>
+            Context engineering, RAG, hybrid retrieval, vector embeddings, MCP, multi-agent systems, XGBoost,
+            Random Forest
+          </dd>
+          <dt>Full stack</dt>
+          <dd>React, Next.js, Node.js, FastAPI, Flask, REST APIs, HTML, CSS</dd>
+          <dt>Native applications</dt>
+          <dd>Android, iOS, iPadOS, macOS, PencilKit, Vision, PDFKit</dd>
+          <dt>Data &amp; infrastructure</dt>
+          <dd>MySQL, PostgreSQL, Neo4j, pgvector, SQLite, Docker</dd>
+          <dt>Developer tools</dt>
+          <dd>Git, GitHub Actions, Git worktrees, npm, XCTest, Vitest, CI/CD</dd>
+          <dt>Robotics &amp; hardware</dt>
+          <dd>MATLAB, Simulink, Arduino, robotic kinematics, hardware integration</dd>
+        </dl>
+      </section>
+    </main>
+    <footer><a href="./#work">← Experience</a><a href="./#projects">Selected work ↗</a></footer>
+    <script src="./script.js?v=6"></script>
+  </body>
 </html>
