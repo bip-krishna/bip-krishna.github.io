@@ -198,12 +198,24 @@ nav.rail {
   flex-direction: column;
   gap: 4px;
   padding: 7px 5px;
-  border-radius: 0 16px 16px 0;
-  background: #123f37;
-  color: #fafaf7;
-  box-shadow:
-    inset 0 0 0 1px #ffffff24,
-    0 3px 12px #06271e14;
+  color: #000;
+}
+/* Shape the face and its offset shadow without clipping the links or tooltips. */
+nav.rail::before,
+nav.rail::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  clip-path: polygon(0 0, 100% 9%, 100% 91%, 0 100%);
+}
+nav.rail::before {
+  inset: -13px -3px -16px 0;
+  background: #000;
+}
+nav.rail::after {
+  inset: -12px 0;
+  background: #fff;
 }
 .rail .icon {
   background: none;
@@ -453,8 +465,8 @@ dialog form[method="dialog"] button {
     color: var(--accent);
   }
   .rail .icon:hover {
-    background: #ffffff15;
-    color: #a2f3df;
+    background: #0000000a;
+    color: #000;
   }
   nav:not(.rail) .icon:hover {
     box-shadow: inset 0 0 0 1.5px currentColor;
@@ -574,7 +586,6 @@ dialog form[method="dialog"] button {
   }
   nav.rail {
     padding: 5px 1px;
-    border-radius: 0 12px 12px 0;
     gap: 1px;
   }
   .rail .icon {
@@ -671,7 +682,7 @@ dialog form[method="dialog"] button {
     flex-wrap: wrap;
   }
 }
-@media (max-height: 325px) {
+@media (max-height: 196px) {
   nav.rail {
     justify-content: flex-start;
     max-height: 100svh;
