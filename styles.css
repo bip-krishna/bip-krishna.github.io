@@ -573,19 +573,11 @@ dialog form[method="dialog"] button {
   @keyframes intro-slide {
     from {
       opacity: 0;
-      transform: translateX(-44px);
+      transform: translateX(-24px);
     }
   }
   nav:not(.rail) {
-    animation: intro-slide 380ms var(--ease);
-  }
-  @keyframes panel-slide {
-    from {
-      transform: translate(calc(-100% - 14px), -50%);
-    }
-  }
-  nav.rail {
-    animation: panel-slide 380ms cubic-bezier(0.22, 0.8, 0.24, 1);
+    animation: intro-slide 320ms cubic-bezier(0.42, 0, 0.58, 1);
   }
   .face {
     transition: transform 0.125s ease;

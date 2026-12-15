@@ -38,12 +38,54 @@ if ($("#projects")) {
     slot = $(".shortcut-slot"),
     projects = $("#projects");
   const projectLink = shortcuts.querySelector('a[href="#projects"]');
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let docked = false;
+  let slide;
+
+  function moveShortcuts(showRail) {
+    if (docked === showRail) return;
+    docked = showRail;
+    if (reducedMotion.matches) {
+      shortcuts.classList.toggle("rail", docked);
+      return;
+    }
+
+    // Keep the panel mounted until it has slid out. Reversals continue
+    // from the current frame, even if the user changes direction mid-slide.
+    if (slide) {
+      slide.reverse();
+      return;
+    }
+    shortcuts.classList.add("rail");
+    slide = shortcuts.animate(
+      [
+        { transform: "translate(calc(-100% - 4px), -50%)", opacity: 0 },
+        { transform: "translate(0, -50%)", opacity: 1 },
+      ],
+      { duration: 500, easing: "cubic-bezier(0.42, 0, 0.58, 1)", fill: "both" },
+    );
+    if (!docked) {
+      slide.currentTime = slide.effect.getTiming().duration;
+      slide.reverse();
+    }
+    slide.onfinish = resetSlide;
+  }
+
+  function resetSlide() {
+    if (slide) {
+      slide.onfinish = null;
+      slide.cancel();
+    }
+    slide = null;
+    shortcuts.classList.toggle("rail", docked);
+  }
+  reducedMotion.addEventListener("change", resetSlide);
+
   function placeShortcuts() {
     const rect = projects.getBoundingClientRect();
     // Allow for the scroll padding above Projects and small scroll reversals.
     const bottom = slot.getBoundingClientRect().bottom;
-    const threshold = shortcuts.classList.contains("rail") ? 18 : 6;
-    shortcuts.classList.toggle("rail", bottom <= threshold);
+    moveShortcuts(bottom <= (docked ? 18 : 6));
     const active = rect.top < innerHeight * 0.33 && rect.bottom > innerHeight * 0.33;
     if (active !== projectLink.hasAttribute("aria-current")) {
       if (active) projectLink.setAttribute("aria-current", "location");
