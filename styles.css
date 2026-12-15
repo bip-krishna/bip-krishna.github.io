@@ -84,7 +84,7 @@ header {
 footer,
 small,
 .meta,
-#pdf,
+.resume-details,
 .location {
   font: 500 12px/1.6 var(--mono);
   color: var(--muted);
@@ -376,7 +376,7 @@ h3 {
 }
 .meta,
 .email,
-#pdf {
+.resume-details {
   color: var(--accent);
 }
 .meta {
@@ -440,6 +440,21 @@ dialog {
   border-radius: 15px;
   padding: 34px;
   width: min(540px, 94%);
+}
+#pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 10px 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 13px/1.5 var(--mono);
+}
+#pdf:hover {
+  background: var(--accent);
 }
 dialog::backdrop {
   background: #101a1777;

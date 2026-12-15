@@ -17,7 +17,7 @@
       name="description"
       content="Krishna Kumar Jha’s portfolio. Electronics and Communication Engineering at NIT Calicut, developer tools, native apps and intelligent hardware."
     />
-    <link rel="stylesheet" href="./styles.css?v=10" />
+    <link rel="stylesheet" href="./styles.css?v=11" />
     <script>
       try {
         if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
@@ -360,6 +360,22 @@
       <form method="dialog"><button aria-label="Close résumé">×</button></form>
       <h2 id="cv-head">Krishna Kumar Jha</h2>
       <p>Electronics &amp; Communication Engineering<br />NIT Calicut · Class of 2029 · CGPA 8.83/10</p>
+      <a id="pdf" href="./Krishna-Kumar-Jha-Resume.pdf" download>
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+        </svg>
+        Download résumé (PDF)
+      </a>
       <h3>Selected projects</h3>
       <p>Gridmind · Folio · MetroMind AI</p>
       <h3>Experience</h3>
@@ -369,7 +385,7 @@
         Top 7 solo finalist at the Kochi Metro Hackathon. Built an admissions queue system in 36 hours with a
         team of four at code.INIT().
       </p>
-      <a id="pdf" href="achievements.html">Education, skills &amp; achievements ↗</a>
+      <a class="resume-details" href="achievements.html">Education, skills &amp; achievements ↗</a>
     </dialog>
 
     <dialog id="project-modal" aria-labelledby="project-name">
