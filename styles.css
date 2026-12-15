@@ -199,40 +199,70 @@ nav.rail {
   padding: 7px 5px;
   color: #000;
 }
-/* Shape the face and its offset shadow without clipping the links or tooltips. */
-nav.rail::before,
-nav.rail::after {
-  content: "";
+/* The curved backplate is separate from the links so labels can extend past its edge. */
+.rail-shell {
+  display: none;
+}
+.rail .rail-shell {
+  display: block;
   position: absolute;
   z-index: -1;
   pointer-events: none;
-  clip-path: polygon(0 0, 100% 9%, 100% 91%, 0 100%);
-}
-nav.rail::before {
-  inset: -13px -3px -16px 0;
-  background: #000;
-}
-nav.rail::after {
-  inset: -12px 0;
-  background: #fff;
+  width: calc(100% + 4px);
+  height: calc(100% + 36px);
+  left: 0;
+  top: -18px;
+  filter: drop-shadow(2px 4px 4px #0002);
 }
 .rail .icon {
   background: none;
-  border-radius: 10px;
+  border-radius: 36%;
   width: 48px;
   height: 48px;
+  isolation: isolate;
+}
+.rail .icon::before,
+.rail .icon::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: inherit;
+}
+/* Recessed socket and raised button face share the same light direction. */
+.rail .icon::before {
+  inset: 0;
+  background: linear-gradient(145deg, #a4a4a4, #ebebeb 56%, #fff);
+  box-shadow:
+    inset 0 1px 3px #0003,
+    0 1px 1px white;
+}
+.rail .icon::after {
+  inset: 2px 2px 4px;
+  background: radial-gradient(ellipse at 32% 15%, white 15%, #f6f6f5 62%, #dfdfde);
+  box-shadow:
+    inset 1px 1px 1px white,
+    inset -1px -1px 2px #0001,
+    0 1px 0 #ccc,
+    0 2px 0 #aaa,
+    0 3px 1px #0005,
+    1px 4px 5px #0002;
 }
 .rail .icon:focus-visible {
   outline-color: currentColor;
-  outline-offset: -2px;
+  outline-offset: 1px;
 }
 .rail .icon svg {
-  width: 29px;
-  height: 29px;
+  width: 26px;
+  height: 26px;
+  fill: url(#icon-ink) currentColor;
+  filter: drop-shadow(0 0.8px 0 #000) drop-shadow(0 1px 0.65px #0003);
+  position: relative;
+  top: -2px;
 }
 .rail .icon:nth-child(-n + 2) svg {
-  width: 34px;
-  height: 34px;
+  width: 31px;
+  height: 31px;
 }
 .rail .icon span {
   top: auto;
@@ -527,7 +557,6 @@ dialog form[method="dialog"] button {
     color: var(--accent);
   }
   .rail .icon:hover {
-    background: #0000000a;
     color: #000;
   }
   nav:not(.rail) .icon:hover {
@@ -535,6 +564,12 @@ dialog form[method="dialog"] button {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
+  .rail .icon::after,
+  .rail .icon svg {
+    transition:
+      transform 160ms var(--ease),
+      box-shadow 160ms var(--ease);
+  }
   @keyframes intro-slide {
     from {
       opacity: 0;
@@ -563,10 +598,14 @@ dialog form[method="dialog"] button {
     .mascot:hover .wave {
       transform: rotate(15deg);
     }
-    .icon:hover svg {
+    .rail .icon:hover::after,
+    .rail .icon:hover svg {
+      transform: translateY(-2px);
+    }
+    nav:not(.rail) .icon:hover svg {
       transform: translateY(-1px) scale(1.04);
     }
-    .icon:nth-child(3):hover svg {
+    nav:not(.rail) .icon:nth-child(3):hover svg {
       transform: rotate(-10deg);
     }
     .train,
@@ -589,6 +628,15 @@ dialog form[method="dialog"] button {
       }
     }
   }
+}
+.rail .icon:active::after {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 3px #0002,
+    0 1px 1px #0003;
+}
+.rail .icon:active svg {
+  transform: translateY(2px);
 }
 @media (prefers-reduced-motion: reduce) {
   :root {
@@ -648,11 +696,20 @@ dialog form[method="dialog"] button {
   }
   nav.rail {
     padding: 5px 1px;
-    gap: 1px;
+    gap: 2px;
   }
   .rail .icon {
     width: 44px;
-    height: 46px;
+    height: 44px;
+  }
+  .rail .icon::before {
+    inset: 2px;
+  }
+  .rail .icon::after {
+    inset: 4px 4px 6px;
+  }
+  .rail .rail-shell {
+    width: calc(100% + 2px);
   }
   .rail .icon svg {
     width: 23px;

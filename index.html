@@ -17,7 +17,7 @@
       name="description"
       content="Krishna Kumar Jha’s portfolio. Electronics and Communication Engineering at NIT Calicut, developer tools, native apps and intelligent hardware."
     />
-    <link rel="stylesheet" href="./styles.css?v=12" />
+    <link rel="stylesheet" href="./styles.css?v=13" />
     <script>
       try {
         if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
@@ -110,6 +110,42 @@
                   /></svg
                 ><span>Projects</span></a
               >
+              <svg class="rail-shell" viewBox="0 0 64 202" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="shell-face" x2="1" y2=".35">
+                    <stop stop-color="#f5f5f4" />
+                    <stop offset=".42" stop-color="#fff" />
+                    <stop offset=".92" stop-color="#f5f5f4" />
+                    <stop offset="1" stop-color="#dededc" />
+                  </linearGradient>
+                  <linearGradient id="shell-rim" x2="0" y2="1">
+                    <stop stop-color="#777" />
+                    <stop offset=".09" stop-color="#f9f9f8" />
+                    <stop offset=".30" stop-color="#aeaeac" />
+                    <stop offset=".8" stop-color="#949492" />
+                    <stop offset="1" stop-color="#434342" />
+                  </linearGradient>
+                  <linearGradient id="icon-ink" x2=".2" y2="1">
+                    <stop stop-color="#474747" />
+                    <stop offset=".48" stop-color="#171717" />
+                    <stop offset="1" stop-color="#080808" />
+                  </linearGradient>
+                  <path
+                    id="shell-profile"
+                    d="M-4 1 C13 2 31 7 45 14 Q61 22 61 42 V158 Q61 178 45 186 C31 193 13 198 -4 199Z"
+                  />
+                </defs>
+                <use href="#shell-profile" x="2" y="2" fill="#101010" stroke="#101010" />
+                <use
+                  href="#shell-profile"
+                  x="1"
+                  y="1"
+                  fill="url(#shell-rim)"
+                  stroke="#242424"
+                  stroke-width=".6"
+                />
+                <use href="#shell-profile" fill="url(#shell-face)" stroke="#b6b6b4" stroke-width=".7" />
+              </svg>
             </nav>
           </div>
           <button type="button" aria-haspopup="dialog" id="resume">View résumé ↗</button
