@@ -54,5 +54,52 @@ if ($("#projects")) {
   addEventListener("resize", placeShortcuts);
   new ResizeObserver(placeShortcuts).observe(document.body);
   placeShortcuts();
-  $("#resume").onclick = () => $("#resume-modal").showModal();
+  const resume = $("#resume-modal");
+  const viewer = $("#resume-viewer");
+  const pdfUrl = $("#pdf").href;
+
+  function embedResume() {
+    const frame = document.createElement("iframe");
+    frame.title = "Krishna Kumar Jha — Résumé (PDF)";
+    frame.src = pdfUrl + "#view=FitH&navpanes=0";
+    viewer.replaceChildren(frame);
+  }
+
+  // Touch browsers can show only the first page of a PDF inside an iframe.
+  // Load the renderer only when needed, and read the same file as the download.
+  async function renderResume() {
+    const library = "https://cdn.jsdelivr.net/npm/pdfjs-dist@5.6.205/legacy/build/";
+    const pdfjs = await import(library + "pdf.min.mjs");
+    pdfjs.GlobalWorkerOptions.workerSrc = library + "pdf.worker.min.mjs";
+    const pdf = await pdfjs.getDocument(pdfUrl).promise;
+    try {
+      const pages = document.createDocumentFragment();
+      for (let i = 1; i <= pdf.numPages; i++) {
+        const page = await pdf.getPage(i);
+        const viewport = page.getViewport({ scale: 2.5 });
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.ceil(viewport.width);
+        canvas.height = Math.ceil(viewport.height);
+        canvas.setAttribute("role", "img");
+        canvas.setAttribute("aria-label", "Résumé page " + i + " of " + pdf.numPages);
+        await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+        pages.append(canvas);
+      }
+      viewer.replaceChildren(pages);
+    } finally {
+      await pdf.destroy();
+    }
+  }
+
+  $("#resume").onclick = () => {
+    resume.showModal();
+    viewer.scrollTop = 0;
+    if (viewer.hasChildNodes()) return;
+    if (navigator.pdfViewerEnabled && !matchMedia("(pointer: coarse)").matches) {
+      embedResume();
+    } else {
+      viewer.textContent = "Loading résumé…";
+      renderResume().catch(embedResume);
+    }
+  };
 }
